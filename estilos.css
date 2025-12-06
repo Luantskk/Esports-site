@@ -1,0 +1,61 @@
+body {
+    background: linear-gradient(135deg, #1e1f26, #11141a);
+    color: #e5e5e5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.navbar {
+    background-color: #0c0f14;
+    padding: 15px;
+}
+
+
+
+.banner {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.img-topo {
+    width: 100%;
+    max-width: 800px;
+    margin: auto; 
+    border-radius: 10px;
+}
+
+
+
+.banner .titulo-principal {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #fff;
+}
+
+
+.cards-area {
+    background-color: #0f1218;
+}
+
+.card {
+    background-color: #181c24;
+    border: 1px solid #272c35;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+
+.btn-custom {
+    background-color: #0077ff;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: .3s;
+}
+
+.btn-custom:hover {
+    background-color: #005fcc;
+}
